@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Shop page for the Converse basketball shoes">
+        <meta name="robots" content="noindex, nofollow">
+        <title>Project: Converse Shop Page</title>
+        <!-- fonts -->
+
+        <!-- css -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body data-page="shop">
+        <header class="site-header" id="site-header"></header>
+        <main>
+            <!-- Left Sidebar: 5 Visual Dropdowns (Native HTML, 0 JS needed!) -->
+            <aside class="shop-sidebar">
+                <h2>Filters</h2>
+
+                <details>
+                    <summary>Category</summary>
+                    <ul>
+                        <li><input type="checkbox" id="cat-high"><label for="cat-high">High Tops</label></li>
+                        <li><input type="checkbox" id="cat-low"><label for="cat-low">Low Tops</label></li>
+                        <li><input type="checkbox" id="cat-sig"><label for="cat-sig">Signature Shoes</label></li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Era</summary>
+                    <ul>
+                        <li><input type="checkbox" id="era-60s"><label for="era-60s">1960s (All Star)</label></li>
+                        <li><input type="checkbox" id="era-80s"><label for="era-80s">1980s (Weapon)</label></li>
+                        <li><input type="checkbox" id="era-20s"><label for="era-20s">2020s (SHAI 001)</label></li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Size (US)</summary>
+                    <ul>
+                        <li><input type="checkbox" id="sz-8"><label for="sz-8">8 – 9.5</label></li>
+                        <li><input type="checkbox" id="sz-10"><label for="sz-10">10 – 11.5</label></li>
+                        <li><input type="checkbox" id="sz-12"><label for="sz-12">12 – 13.5</label></li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Color</summary>
+                    <ul>
+                        <li><input type="checkbox" id="col-blk"><label for="col-blk">Black / White</label></li>
+                        <li><input type="checkbox" id="col-red"><label for="col-red">Red / Teal</label></li>
+                        <li><input type="checkbox" id="col-multi"><label for="col-multi">Multi / Camo</label></li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Price</summary>
+                    <ul>
+                        <li><input type="checkbox" id="pr-1"><label for="pr-1">Under $100</label></li>
+                        <li><input type="checkbox" id="pr-2"><label for="pr-2">$100 – $150</label></li>
+                        <li><input type="checkbox" id="pr-3"><label for="pr-3">$150+</label></li>
+                    </ul>
+                </details>
+
+                <button type="button" class="filter-btn">Apply Filters</button>
+            </aside>
+
+            <!-- Right Side: 9-12 Product Cards Rendered by JS -->
+            <section class="shop-grid" id="shop-grid"></section>
+        </main>
+        <footer class="site-footer" id="site-footer"></footer>
+        <!-- js-->
+        <script src="js/component.js" defer></script>
+        <script src="js/main.js" defer></script>
+    </body>
+</html>
