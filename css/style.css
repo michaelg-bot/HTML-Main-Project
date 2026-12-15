@@ -1,0 +1,533 @@
+/* reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+main {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+/* header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+.site-header img {
+    height: 6rem;
+    width: auto;
+}
+
+.site-header ul,
+.site-header menu {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 2rem;
+}
+
+.site-header a {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+.site-header a:hover {
+    text-decoration: underline;
+}
+
+/* footer */
+.site-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 2.5rem 2rem;
+    margin-top: 3rem;
+}
+
+.site-footer ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* 2 columns of 5 links under the address and year */
+.site-footer nav ul,
+.site-footer nav menu {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1.5rem;
+    margin-top: 1rem;
+}
+
+.site-footer li,
+.site-footer p {
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* makes map as tall as the footer column without pushing width */
+.site-footer iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 16rem;
+    border: 0;
+}
+
+/* carousel */
+.homepage-carousel,
+.allstar-carousel,
+.weapon-carousel,
+.shai-carousel {
+    position: relative;
+    width: 100%;
+    background-color: #f4f4f4;
+}
+
+.carousel-slide {
+    width: 100%;
+    height: 28rem;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 auto;
+}
+
+/* prev and next buttons centered on left and right */
+.carousel-prev,
+.carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1rem;
+    font-size: 1.25rem;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.carousel-prev {
+    left: 1rem;
+}
+
+.carousel-next {
+    right: 1rem;
+}
+
+.carousel-prev:hover,
+.carousel-next:hover {
+    background-color: #444444;
+}
+
+/* homepage hero */
+.hero {
+    position: relative;
+    margin-bottom: 3rem;
+    background-color: #f4f4f4;
+}
+
+/* lets homepage ads fit naturally without cropping top or bottom */
+.homepage-carousel .carousel-slide {
+    height: auto;
+    max-height: 36rem;
+    object-fit: contain;
+}
+
+/* semi-transparent text overlay sitting at the bottom of the hero image */
+.text-carousel {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 1.5rem 1rem;
+}
+
+.text-carousel-title {
+    font-size: 2rem;
+}
+
+.text-carousel-p {
+    max-width: 40rem;
+    margin: 0 auto;
+    color: #222222;
+}
+
+/* homepage cta */
+.cta {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.cta-article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+    align-items: center;
+}
+
+.cta-article img {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.allstar-button,
+.weapon-button,
+.shai-button {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.allstar-button:hover,
+.weapon-button:hover,
+.shai-button:hover {
+    background-color: #444444;
+}
+
+/* product pages */
+.product-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+    margin-bottom: 3rem;
+}
+
+.product-title {
+    font-size: 2rem;
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.sizes-fieldset {
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+.sizes-fieldset legend {
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+/* 4 columns for shoe sizes */
+.sizes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.size-options input[type="radio"] {
+    display: none;
+}
+
+.size-options label {
+    display: block;
+    text-align: center;
+    padding: 0.75rem 0;
+    border: 1px solid #cccccc;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.size-options input[type="radio"]:checked + label {
+    background-color: #111111;
+    color: #ffffff;
+    border-color: #111111;
+}
+
+.buy-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.add-to-cart,
+.buy-now {
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.add-to-cart {
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+}
+
+.buy-now {
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #111111;
+}
+
+/* reviews and description */
+.reviews {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    border-top: 1px solid #dddddd;
+    padding-top: 2.5rem;
+}
+
+.review-card {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 1.25rem;
+}
+
+.review-image {
+    width: 8rem;
+    height: 8rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.product-description-container {
+    display: flex;
+    align-items: center;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 2rem;
+}
+
+/* shop page */
+.shop-sidebar {
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.shop-sidebar details {
+    border-bottom: 1px solid #dddddd;
+    padding: 0.75rem 0;
+}
+
+.shop-sidebar summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shop-sidebar ul {
+    list-style: none;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.filter-btn {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.shop-card {
+    background-color: #f4f4f4;
+}
+
+.shop-card-img {
+    width: 100%;
+    height: 16rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.shop-card-title {
+    font-size: 1rem;
+    padding: 0.75rem 1rem 0.25rem;
+}
+
+.shop-card-price {
+    font-weight: bold;
+    color: #555555;
+    padding: 0 1rem 1rem;
+}
+
+/* about page */
+.about-intro {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.about-history {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.history-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+}
+
+.history-images {
+    display: flex;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.history-img {
+    width: 100%;
+    min-width: 0;
+    height: 18rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* zooms out on Bill Russell's photo so his rings fit without cropping */
+.history-card:first-child .history-img:first-child {
+    object-fit: contain;
+    background-color: #e5e5e5;
+}
+
+.history-era {
+    display: block;
+    font-weight: bold;
+    color: #555555;
+    margin-bottom: 0.5rem;
+}
+
+/* contact page */
+.contact-info {
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.contact-details {
+    list-style: none;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.review-form-section {
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+}
+
+#review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+#review-form input[type="text"],
+#review-form textarea {
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #cccccc;
+    font: inherit;
+    background-color: #ffffff;
+}
+
+#review-form textarea {
+    height: 7rem;
+}
+
+#review-form button {
+    padding: 0.85rem;
+    background-color: #111111;
+    color: #ffffff;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* mobile and tablet */
+@media (max-width: 50rem) {
+    .site-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .text-carousel {
+        position: static;
+    }
+
+    .site-footer,
+    .cta-article,
+    .product-hero,
+    .reviews,
+    .shop-grid,
+    .history-card {
+        grid-template-columns: 1fr;
+    }
+}
